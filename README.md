@@ -162,6 +162,7 @@ npm run dev        # demo
 npm test           # unit tests
 npm run test.e2e   # browser tests, uses the installed Google Chrome
 npm run build
+npm run build.demo # static demo site in dist/
 ```
 
 ## Author

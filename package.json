@@ -1,6 +1,6 @@
 {
   "name": "qwik-sortable",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Accessible sortable drag and drop lists for Qwik 2. Mouse, touch and keyboard.",
   "keywords": [
     "qwik",
@@ -31,6 +31,7 @@
     "build": "npm run build.lib && npm run build.types",
     "build.lib": "vite build --mode lib",
     "build.types": "tsc -p tsconfig.types.json",
+    "build.demo": "vite build -c demo/vite.config.ts && vite build -c demo/vite.ssg.config.ts",
     "typecheck": "tsc --noEmit --incremental false",
     "lint": "eslint \"src/**/*.ts*\"",
     "fmt": "prettier --write .",
@@ -55,5 +56,13 @@
     "typescript-eslint": "8.56.1",
     "vite": "8.3.8",
     "vitest": "4.1.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsagrahari23/qwik-sortable.git"
+  },
+  "homepage": "https://github.com/fsagrahari23/qwik-sortable#readme",
+  "bugs": {
+    "url": "https://github.com/fsagrahari23/qwik-sortable/issues"
   }
 }
