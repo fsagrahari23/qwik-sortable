@@ -1,0 +1,59 @@
+{
+  "name": "qwik-sortable",
+  "version": "0.1.0",
+  "description": "Accessible sortable drag and drop lists for Qwik 2. Mouse, touch and keyboard.",
+  "keywords": [
+    "qwik",
+    "drag and drop",
+    "dnd",
+    "sortable",
+    "kanban",
+    "reorder",
+    "accessible"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./lib/index.qwik.mjs",
+  "qwik": "./lib/index.qwik.mjs",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.qwik.mjs"
+    }
+  },
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "dev": "vite --mode ssr",
+    "build": "npm run build.lib && npm run build.types",
+    "build.lib": "vite build --mode lib",
+    "build.types": "tsc -p tsconfig.types.json",
+    "typecheck": "tsc --noEmit --incremental false",
+    "lint": "eslint \"src/**/*.ts*\"",
+    "fmt": "prettier --write .",
+    "test": "vitest run",
+    "test.e2e": "playwright test",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "@qwik.dev/core": "^2.0.0-rc.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "1.66.1",
+    "@qwik.dev/core": "2.0.0-rc.6",
+    "@qwik.dev/router": "2.0.0-rc.6",
+    "@types/node": "25.6.0",
+    "eslint": "10.15.0",
+    "eslint-plugin-qwik": "2.0.0-rc.6",
+    "globals": "17.0.0",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.56.1",
+    "vite": "8.3.8",
+    "vitest": "4.1.12"
+  }
+}
